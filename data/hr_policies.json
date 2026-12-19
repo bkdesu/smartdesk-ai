@@ -1,0 +1,72 @@
+[
+    {
+        "id": "HR001",
+        "domain": "HR Policies",
+        "title": "Paid Time Off Policy",
+        "content": "Full-time employees receive 20 days of paid time off annually, accrued monthly. PTO requests must be submitted through Workday and approved by the employee's manager. A maximum of five unused days can be carried into the following calendar year.",
+        "keywords": ["pto", "vacation", "annual leave", "carryover", "time off"]
+    },
+    {
+        "id": "HR002",
+        "domain": "HR Policies",
+        "title": "Sick Leave Policy",
+        "content": "Employees receive 10 paid sick days per calendar year. Employees should notify their manager as soon as possible when unable to work. A medical certificate may be requested for absences exceeding three consecutive working days, subject to applicable law.",
+        "keywords": ["sick leave", "illness", "medical leave", "absence"]
+    },
+    {
+        "id": "HR003",
+        "domain": "HR Policies",
+        "title": "Remote and Hybrid Work Policy",
+        "content": "Eligible employees may work remotely up to two days per week with manager approval. Employees must remain available during core business hours from 10 AM to 3 PM Central Time. Permanent remote work arrangements require HR approval.",
+        "keywords": ["remote work", "hybrid", "work from home", "wfh"]
+    },
+    {
+        "id": "HR004",
+        "domain": "HR Policies",
+        "title": "Parental Leave Policy",
+        "content": "Eligible full-time employees receive 12 weeks of paid parental leave following the birth or adoption of a child. Employees should notify HR at least 30 days before the anticipated leave start date when possible.",
+        "keywords": ["parental leave", "maternity", "paternity", "adoption"]
+    },
+    {
+        "id": "HR005",
+        "domain": "HR Policies",
+        "title": "Employee Health Benefits",
+        "content": "Full-time employees are eligible for medical, dental, and vision insurance. New employees must complete benefits enrollment within 30 days of their start date. Existing employees can modify coverage during annual open enrollment or following a qualifying life event.",
+        "keywords": ["health insurance", "medical", "dental", "vision", "benefits"]
+    },
+    {
+        "id": "HR006",
+        "domain": "HR Policies",
+        "title": "Performance Review Process",
+        "content": "Performance reviews are conducted twice annually in June and December. Employees complete a self-assessment in Workday, followed by manager feedback and a performance discussion. Employees and managers jointly establish development goals.",
+        "keywords": ["performance review", "appraisal", "feedback", "goals"]
+    },
+    {
+        "id": "HR007",
+        "domain": "HR Policies",
+        "title": "Learning and Development Reimbursement",
+        "content": "Full-time employees are eligible for up to $2000 annually for approved professional development courses, certifications, and conferences. Manager approval is required before enrollment. Reimbursement requests must include proof of payment and course completion.",
+        "keywords": ["training", "certification", "learning", "education", "reimbursement"]
+    },
+    {
+        "id": "HR008",
+        "domain": "HR Policies",
+        "title": "Employee Referral Program",
+        "content": "Employees may refer candidates through the internal careers portal. Eligible successful referrals receive a $1500 bonus after the referred employee completes 90 days of employment. Hiring managers and recruitment team members are excluded from referral bonuses for positions they directly manage.",
+        "keywords": ["referral", "hiring", "recruitment", "referral bonus"]
+    },
+    {
+        "id": "HR009",
+        "domain": "HR Policies",
+        "title": "Business Travel and Expense Policy",
+        "content": "Business travel requires prior manager approval. Employees must submit expense reports within 30 days of completing their trip. Itemized receipts are required for expenses exceeding $25. The standard domestic meal allowance is $75 per day.",
+        "keywords": ["travel", "expense", "receipts", "meal allowance", "reimbursement"]
+    },
+    {
+        "id": "HR010",
+        "domain": "HR Policies",
+        "title": "Workplace Conduct and Grievance Policy",
+        "content": "Employees are expected to maintain a respectful and professional workplace. Concerns regarding discrimination, harassment, or inappropriate conduct may be reported directly to HR or through the confidential ethics reporting channel. Retaliation against employees reporting concerns in good faith is prohibited.",
+        "keywords": ["conduct", "harassment", "discrimination", "grievance", "ethics"]
+    }
+]

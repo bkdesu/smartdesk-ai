@@ -1,0 +1,72 @@
+[
+    {
+        "id": "ONB001",
+        "domain": "Onboarding",
+        "title": "New Employee First Day Checklist",
+        "content": "New employees should attend the HR orientation session, collect their corporate laptop and employee badge, activate their corporate account, complete MFA enrollment, and meet their reporting manager on their first day.",
+        "keywords": ["first day", "new hire", "checklist", "orientation"]
+    },
+    {
+        "id": "ONB002",
+        "domain": "Onboarding",
+        "title": "Corporate Account Activation",
+        "content": "New employees receive account activation instructions at their registered personal email address before their start date. Employees must activate their corporate account, create a password, and configure multi-factor authentication before accessing enterprise applications.",
+        "keywords": ["account activation", "new account", "credentials", "login", "mfa"]
+    },
+    {
+        "id": "ONB003",
+        "domain": "Onboarding",
+        "title": "New Hire Equipment Provisioning",
+        "content": "New employees receive a corporate laptop, charger, headset, keyboard, and mouse based on their role. Equipment is prepared before the employee's start date. Remote employees receive equipment at their registered shipping address.",
+        "keywords": ["equipment", "laptop", "hardware", "shipping", "new hire"]
+    },
+    {
+        "id": "ONB004",
+        "domain": "Onboarding",
+        "title": "Mandatory New Hire Training",
+        "content": "New employees must complete information security, data privacy, workplace conduct, and compliance training within 30 days of joining. Training modules are available through the corporate learning management system.",
+        "keywords": ["mandatory training", "compliance", "security training", "lms"]
+    },
+    {
+        "id": "ONB005",
+        "domain": "Onboarding",
+        "title": "Employment Documentation",
+        "content": "New employees must submit required employment eligibility documentation, tax withholding forms, signed employment agreements, and emergency contact information through the HR onboarding portal. HR will provide applicable submission deadlines.",
+        "keywords": ["documents", "employment eligibility", "i9", "w4", "paperwork"]
+    },
+    {
+        "id": "ONB006",
+        "domain": "Onboarding",
+        "title": "Employee Badge and Building Access",
+        "content": "Employees collect their identification badge from the office security desk after presenting valid identification. The badge provides access to authorized office locations. Additional building access requires manager approval.",
+        "keywords": ["badge", "building access", "office access", "security", "identification"]
+    },
+    {
+        "id": "ONB007",
+        "domain": "Onboarding",
+        "title": "New Employee Benefits Enrollment",
+        "content": "Eligible new employees must enroll in medical, dental, and vision benefits through Workday within 30 days of their start date. HR provides an enrollment guide during orientation.",
+        "keywords": ["benefits enrollment", "insurance", "medical", "new hire benefits"]
+    },
+    {
+        "id": "ONB008",
+        "domain": "Onboarding",
+        "title": "Onboarding Buddy Program",
+        "content": "Each new employee is assigned an onboarding buddy for the first 30 days. The buddy helps the employee understand team processes, internal tools, organizational culture, and day-to-day responsibilities.",
+        "keywords": ["buddy", "mentor", "onboarding support", "team introduction"]
+    },
+    {
+        "id": "ONB009",
+        "domain": "Onboarding",
+        "title": "New Hire 30-60-90 Day Plan",
+        "content": "Managers establish a 30-60-90 day onboarding plan for new employees. The first 30 days focus on learning, the next 30 days focus on contributing to team activities, and the final 30 days focus on independent ownership of assigned responsibilities.",
+        "keywords": ["30-60-90", "onboarding plan", "goals", "milestones", "manager"]
+    },
+    {
+        "id": "ONB010",
+        "domain": "Onboarding",
+        "title": "New Hire Enterprise Application Access",
+        "content": "New employees receive standard access to corporate email, collaboration tools, Workday, and the learning management system. Role-specific application access requires a business justification and manager approval through IT Support.",
+        "keywords": ["application access", "new hire access", "permissions", "workday", "tools"]
+    }
+]

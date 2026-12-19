@@ -1,0 +1,107 @@
+[
+    {
+        "id": "IT001",
+        "domain": "IT Support",
+        "title": "VPN Connection Troubleshooting",
+        "content": "If the corporate VPN fails to connect, verify your internet connection, restart the VPN client, and authenticate using your corporate credentials and MFA. If the issue persists, contact IT Support.",
+        "keywords": ["vpn", "remote access", "connection", "mfa"]
+    },
+    {
+        "id": "IT002",
+        "domain": "IT Support",
+        "title": "Corporate Password Reset",
+        "content": "Employees can reset their corporate password through the self-service password portal. Verify your identity using registered MFA. Passwords must contain at least 12 characters, including uppercase, lowercase, numbers, and special characters.",
+        "keywords": ["password", "reset", "forgot password", "credentials"]
+    },
+    {
+        "id": "IT003",
+        "domain": "IT Support",
+        "title": "Account Lockout",
+        "content": "Corporate accounts are temporarily locked after five unsuccessful login attempts. Accounts automatically unlock after 30 minutes. Employees requiring immediate access should contact IT Support.",
+        "keywords": ["account locked", "login failure", "unlock", "authentication"]
+    },
+    {
+        "id": "IT004",
+        "domain": "IT Support",
+        "title": "Multi-Factor Authentication Setup",
+        "content": "All employees must enroll in MFA using Microsoft Authenticator. Open the corporate security portal, select Add Authentication Method, and scan the displayed QR code using the authenticator application.",
+        "keywords": ["mfa", "2fa", "authenticator", "security", "qr code"]
+    },
+    {
+        "id": "IT005",
+        "domain": "IT Support",
+        "title": "Software Installation Request",
+        "content": "Employees can install approved applications through the corporate software center. Applications not listed require manager approval and IT security review. Standard software requests are processed within three business days.",
+        "keywords": ["software", "installation", "application", "license", "approval"]
+    },
+    {
+        "id": "IT006",
+        "domain": "IT Support",
+        "title": "Laptop Performance Issues",
+        "content": "For slow laptop performance, restart the device, close unused applications, check available disk space, and install pending operating system updates. Maintain at least 15 percent free disk space. Contact IT if performance remains poor.",
+        "keywords": ["laptop", "slow", "performance", "memory", "disk space"]
+    },
+    {
+        "id": "IT007",
+        "domain": "IT Support",
+        "title": "Corporate Email Troubleshooting",
+        "content": "If corporate email is not sending or receiving messages, verify network connectivity, restart Outlook, and check mailbox storage. Employees can temporarily access email through Outlook Web while desktop issues are investigated.",
+        "keywords": ["email", "outlook", "mailbox", "send", "receive"]
+    },
+    {
+        "id": "IT008",
+        "domain": "IT Support",
+        "title": "Wi-Fi Connectivity",
+        "content": "Employees should connect corporate devices to the Corporate-Secure wireless network using their corporate credentials. If connectivity fails, forget the network and reconnect. Personal devices must use the guest wireless network.",
+        "keywords": ["wifi", "wireless", "internet", "network", "connectivity"]
+    },
+    {
+        "id": "IT009",
+        "domain": "IT Support",
+        "title": "Lost or Stolen Corporate Device",
+        "content": "Lost or stolen corporate devices must be reported to IT Security immediately. Provide the device asset number, last known location, and approximate time of loss. IT Security will assess the incident and initiate remote device protection where applicable.",
+        "keywords": ["lost laptop", "stolen device", "security incident", "asset"]
+    },
+    {
+        "id": "IT010",
+        "domain": "IT Support",
+        "title": "Application Access Request",
+        "content": "Employees requesting access to enterprise applications such as Salesforce, Workday, or Jira must provide the application name, business justification, and manager approval. Standard access requests are processed within two business days.",
+        "keywords": ["access", "permissions", "salesforce", "workday", "jira"]
+    },
+    {
+        "id": "IT011",
+        "domain": "IT Support",
+        "title": "Printer and Scanner Troubleshooting",
+        "content": "Verify that the printer is powered on and connected to the corporate network. Clear pending print jobs and reinstall the approved printer driver if necessary. Contact IT Support if the printer remains unavailable.",
+        "keywords": ["printer", "scanner", "printing", "driver", "print queue"]
+    },
+    {
+        "id": "IT012",
+        "domain": "IT Support",
+        "title": "Video Conference Troubleshooting",
+        "content": "For Microsoft Teams or Zoom issues, verify microphone and camera permissions, select the correct audio and video devices, and check internet connectivity. Restart the application before joining the meeting again.",
+        "keywords": ["teams", "zoom", "meeting", "camera", "microphone", "audio"]
+    },
+    {
+        "id": "IT013",
+        "domain": "IT Support",
+        "title": "Corporate Laptop Replacement Policy",
+        "content": "Corporate laptops are eligible for standard replacement after four years. Earlier replacement requires IT assessment and manager approval. Employees must return their previous device after receiving a replacement.",
+        "keywords": ["laptop replacement", "hardware", "upgrade", "device refresh"]
+    },
+    {
+        "id": "IT014",
+        "domain": "IT Support",
+        "title": "Phishing and Suspicious Emails",
+        "content": "Employees must not click suspicious links, open unexpected attachments, or provide credentials in response to unsolicited emails. Use the Report Phishing option in Outlook to notify IT Security. If credentials were exposed, immediately contact IT Security.",
+        "keywords": ["phishing", "spam", "suspicious email", "cybersecurity"]
+    },
+    {
+        "id": "IT015",
+        "domain": "IT Support",
+        "title": "IT Support Hours and Response Times",
+        "content": "Standard IT Support operates Monday through Friday from 8 AM to 6 PM Central Time, excluding company holidays. Critical incidents receive 24-hour support. Initial response targets are 30 minutes for critical incidents, four business hours for high-priority issues, and one business day for standard requests.",
+        "keywords": ["support hours", "sla", "response time", "priority", "helpdesk"]
+    }
+]

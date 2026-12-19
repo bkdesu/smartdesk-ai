@@ -1,0 +1,72 @@
+[
+    {
+        "id": "PAY001",
+        "domain": "Payroll & Compensation",
+        "title": "Payroll Schedule",
+        "content": "Employees are paid biweekly on Fridays. If a scheduled payday falls on a company-recognized banking holiday, payroll is processed on the preceding business day. Employees can view the payroll calendar in Workday.",
+        "keywords": ["payday", "payroll schedule", "salary", "biweekly", "pay date"]
+    },
+    {
+        "id": "PAY002",
+        "domain": "Payroll & Compensation",
+        "title": "Accessing Payslips",
+        "content": "Employees can access current and historical payslips by logging into Workday, navigating to the Pay section, and selecting Payslips. Payslips are generally available on the scheduled payday and can be downloaded as PDF files.",
+        "keywords": ["payslip", "pay stub", "salary statement", "workday", "paycheck"]
+    },
+    {
+        "id": "PAY003",
+        "domain": "Payroll & Compensation",
+        "title": "Direct Deposit Setup and Updates",
+        "content": "Employees can configure or update direct deposit information in Workday under Pay and Payment Elections. Changes may take up to two payroll cycles to become effective. Employees should verify their bank account and routing information before submitting changes.",
+        "keywords": ["direct deposit", "bank account", "routing number", "payment elections"]
+    },
+    {
+        "id": "PAY004",
+        "domain": "Payroll & Compensation",
+        "title": "Annual Bonus Program",
+        "content": "Eligible employees participate in the annual performance bonus program. Bonus amounts depend on individual performance, company performance, and role-specific eligibility. Annual bonuses are generally paid in March following the performance review year.",
+        "keywords": ["bonus", "annual bonus", "incentive", "performance bonus"]
+    },
+    {
+        "id": "PAY005",
+        "domain": "Payroll & Compensation",
+        "title": "Annual Compensation Review",
+        "content": "Employee compensation is reviewed annually during the first quarter. Salary adjustments depend on performance, market competitiveness, internal equity, and available budget. Approved salary adjustments generally become effective on April 1.",
+        "keywords": ["salary increase", "raise", "merit increase", "compensation review"]
+    },
+    {
+        "id": "PAY006",
+        "domain": "Payroll & Compensation",
+        "title": "Overtime Compensation",
+        "content": "Eligible non-exempt employees receive overtime compensation in accordance with applicable labor laws. Under the standard company policy, overtime is paid at 1.5 times the regular hourly rate for eligible hours worked beyond 40 hours in a workweek. Employees should obtain manager approval before working overtime.",
+        "keywords": ["overtime", "extra hours", "hourly pay", "non-exempt", "timesheet"]
+    },
+    {
+        "id": "PAY007",
+        "domain": "Payroll & Compensation",
+        "title": "Tax Withholding and Annual Tax Documents",
+        "content": "US employees can update federal and applicable state tax withholding elections through Workday. Annual W-2 forms are made available by January 31 of the following year. Employees should consult a qualified tax professional for personal tax advice.",
+        "keywords": ["tax", "w2", "w4", "withholding", "tax documents"]
+    },
+    {
+        "id": "PAY008",
+        "domain": "Payroll & Compensation",
+        "title": "Retirement Savings and 401k Matching",
+        "content": "Eligible US employees can participate in the company 401k retirement savings plan. The company matches 100 percent of employee contributions up to 4 percent of eligible compensation, subject to plan terms and applicable contribution limits.",
+        "keywords": ["401k", "retirement", "employer match", "contribution", "savings"]
+    },
+    {
+        "id": "PAY009",
+        "domain": "Payroll & Compensation",
+        "title": "Payroll Discrepancies and Missing Payments",
+        "content": "Employees who identify incorrect salary payments, unexpected deductions, or missing payments should review their payslip and report the discrepancy to Payroll Support. Provide the affected pay period and a description of the discrepancy. Payroll Support aims to provide an initial response within two business days.",
+        "keywords": ["missing salary", "incorrect payment", "payroll error", "deduction", "underpayment"]
+    },
+    {
+        "id": "PAY010",
+        "domain": "Payroll & Compensation",
+        "title": "Employee Expense Reimbursement Payments",
+        "content": "Approved employee expense reimbursements are generally processed within 10 business days after final approval. Employees can track reimbursement status through the expense management portal. Rejected claims must be corrected and resubmitted.",
+        "keywords": ["expense reimbursement", "payment status", "expense claim", "reimbursement"]
+    }
+]

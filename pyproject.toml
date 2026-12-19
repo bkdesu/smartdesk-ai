@@ -1,0 +1,29 @@
+[project]
+name = "smartdesk-ai"
+version = "0.1.0"
+description = "Agentic AI-powered enterprise IT and HR support assistant"
+requires-python = ">=3.12,<3.13"
+
+dependencies = [
+    "langchain",
+    "langgraph",
+    "langchain-openai",
+    "langchain-chroma",
+    "langchain-community",
+    "rank-bm25",
+    "python-dotenv",
+    "pydantic",
+    "requests",
+    "streamlit",
+    "pytest",
+    "bcrypt==4.3.0",
+    "presidio-analyzer",
+    "presidio-anonymizer",
+    "spacy",
+    "litellm",
+    "langchain-litellm",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
