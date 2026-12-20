@@ -51,7 +51,7 @@ SmartDesk uses a controlled agentic workflow that combines LLM-driven decision-m
 The orchestrator identifies user intent and routes requests to one of four workflows:
 
 - **Knowledge Search:** Retrieves relevant knowledge articles and generates grounded answers.
-- **Ticket Creation:** Collects required information, requests employee confirmation and creates a Jira ticket.
+- **Ticket Creation:** Collects   equired information, requests employee confirmation and creates a Jira ticket.
 - **Ticket Status:** Retrieves ticket details by ticket number or employee email.
 - **General Conversation:** Handles greetings, application capabilities and unsupported requests.
 
@@ -162,6 +162,8 @@ Solid lines represent logical dependencies and execution paths.
 Dotted lines represent observability integrations.
 
 
+
+
 ## Knowledge Base
 
 The application includes 45 synthetic knowledge articles.
@@ -198,6 +200,7 @@ Before creating a Jira ticket, SmartDesk collects the required information:
 LangGraph interrupts execution and presents the ticket details for employee approval.
 
 The workflow resumes only after receiving the approval decision. A rejected request does not create a Jira ticket.
+
 
 ## Security and Guardrails
 
@@ -361,3 +364,41 @@ Use synthetic employee information when demonstrating the application.
 ## Project Objective
 
 This capstone demonstrates hands-on implementation of enterprise Agentic AI architecture, combining LLM reasoning with controlled workflows, external integrations, human approval, security guardrails, reliability and observability.
+
+## Docker Deployment
+
+### Build the Docker image
+
+```bash
+docker build -t smartdesk-ai:1.0 .
+```
+
+### Run the container
+
+Ensure the local `.env` file contains valid API credentials.
+
+```bash
+docker run --name smartdesk-container \
+  -p 127.0.0.1:8502:8501 \
+  --env-file .env \
+  smartdesk-ai:1.0
+```
+
+Access the application at http://localhost:8502.
+
+### Container lifecycle
+
+```bash
+docker stop smartdesk-container
+docker start smartdesk-container
+docker ps -a
+```
+
+The Docker image packages Python 3.12, application code,
+knowledge base and required dependencies.
+
+Credentials are injected at runtime and excluded from the image.
+
+Docker packaging has been validated locally for Hybrid RAG
+and Jira ticket lookup. The image can be used for future
+deployment to compatible AWS, Azure and GCP container services.
