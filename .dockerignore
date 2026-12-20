@@ -1,0 +1,13 @@
+.venv/
+.env
+.env.*
+.git/
+.gitignore
+__pycache__/
+*.pyc
+*.log
+chroma_db/
+.pytest_cache/
+.DS_Store
+*.egg-info/
+.streamlit/secrets.toml
